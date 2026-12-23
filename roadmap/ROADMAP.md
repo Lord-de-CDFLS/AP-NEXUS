@@ -33,7 +33,7 @@ flowchart LR
 3. **量化初筛**：
    * 采用 **1–10 分制**，赵文章与王越分别独立打分；
    * 综合分采用 **1:1 等权平均分**，记录在批次 `README.md` 与总控面板中，作为最终筛选的基线参考。
-4. **当前进度**：已完成 **`batch-01-2026-12-23/`**（单元 `01–05`）归档与元认知收官共识（详见 [SKILLS_MATRIX_v1.md](../curriculum/essential-skills/SKILLS_MATRIX_v1.md)），后续按 `batch-02`（`06–10`）起持续扩展。
+4. **当前进度**：已完成 **`batch-01-2026-12-23/`**（单元 `01–05`）与 **`batch-02-2026-12-23/`**（单元 `06–10`）共 **2 批 / 10 个候选单元**归档及元认知收官共识（详见 [SKILLS_MATRIX_v1.md](../curriculum/essential-skills/SKILLS_MATRIX_v1.md)），后续按 `batch-03`（`11–15`）起持续扩展。
 
 ---
 

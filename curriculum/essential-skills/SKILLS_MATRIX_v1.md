@@ -23,7 +23,7 @@
 
 ---
 
-## 三、 历史批次候选单元总池（已归档：`1 批 / 共 5 个单元`）
+## 三、 历史批次候选单元总池（已归档：`2 批 / 共 10 个单元`）
 
 ### Batch 01｜`batch-01-2026-12-23`（来源：零准备头脑风暴）
 
@@ -35,7 +35,17 @@
 | **`04`** | 提高审美（广义审美与感受力） | 王越 | 8 | 8 | **8.0** | 科研产物评估与多维感受力 | 待细化 | [查看](history/batch-01-2026-12-23/04-aesthetics-and-perception.md) |
 | **`05`** | 历史研究 / 元研究方法 | 赵文章 | 待评 | 待评 | — | 低门槛人文探究与规律提炼 | 潜在路径 | [查看](history/batch-01-2026-12-23/05-historical-meta-inquiry.md) |
 
-> 新增批次请复制 [history/BATCH_TEMPLATE.md](history/BATCH_TEMPLATE.md)，按 `history/batch-<NN>-<YYYY-MM-DD>/` 与全局累计编号（`06–10`、`11–15`……）归档，并在此处追加对应表格。
+### Batch 02｜`batch-02-2026-12-23`（来源：第二版体系化整合设计）
+
+| 编号 | 单元名称 | 整合 / 保留来源 | 赵文章 | 王越 | 综合均分（1:1） | 核心考核抓手 | 状态 | 详细卡片 |
+| :---: | :--- | :--- | :---: | :---: | :---: | :--- | :---: | :--- |
+| **`06`** | 第一性拆解与对抗思辨<br/>（Problem Framing & Critical Rigor） | 问题定义 + 信息甄别与思辨 | 待评 | 待评 | — | 立项答辩扛住逻辑挑刺 | 已归档 | [查看](history/batch-02-2026-12-23/06-problem-framing-and-critical-rigor.md) |
+| **`07`** | 陌生领域快速元学习<br/>（Meta-Learning & Rapid Synthesis） | 保留（Polymath 核心引擎） | 待评 | 待评 | — | 跨界调研知识图谱与文献综述 | 已归档 | [查看](history/batch-02-2026-12-23/07-meta-learning-and-rapid-synthesis.md) |
+| **`08`** | 人机工作流与实证造物<br/>（AI-Augmented Prototyping & Validation） | AI 边界 + 快速原型 MVP + 实证测试 | 待评 | 待评 | — | 期中可跑可测原型及测试记录 | 已归档 | [查看](history/batch-02-2026-12-23/08-ai-augmented-prototyping-and-validation.md) |
+| **`09`** | 异质协作与冲突转化<br/>（Constructive Friction & Scoping） | 异质协作 + 系统思维与范围控制 | 待评 | 待评 | — | 里程碑交付率、契约执行与匿名互评 | 已归档 | [查看](history/batch-02-2026-12-23/09-constructive-friction-and-scoping.md) |
+| **`10`** | 学术留痕与费曼式叙事<br/>（Rigor, Documentation & Narrative） | 结构化文档规范 + 高阶叙事/教别人 | 待评 | 待评 | — | 全学期 Devlog + Demo Day 答辩 | 已归档 | [查看](history/batch-02-2026-12-23/10-rigor-documentation-and-narrative.md) |
+
+> 新增批次请复制 [history/BATCH_TEMPLATE.md](history/BATCH_TEMPLATE.md)，按 `history/batch-<NN>-<YYYY-MM-DD>/` 与全局累计编号（`11–15`、`16–20`……）归档，并在此处追加对应表格。
 
 ---
 
