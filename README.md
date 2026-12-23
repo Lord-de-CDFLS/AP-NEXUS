@@ -1,7 +1,7 @@
 # Polymathy
 
 **Polymath-Oriented Course for CDFLS International Department (AP Program)**  
-成外国际部 AP 体系 **Polymathy**（通才导向）项目制素质课程研发仓库（`Lord-de-CDFLS/AP-NEXUS`）
+成外国际部 AP 体系 **Polymathy**（通才导向）项目制素质课程研发仓库（`Lord-de-CDFLS/Polymathy_APLiteracyCourse`）
 
 > 面向 **AI 时代** 与 **元认知（Metacognition）** 能力重塑，由成外国际部学生主导发起、校方指导落地的硬核项目制素质课程体系。
 
