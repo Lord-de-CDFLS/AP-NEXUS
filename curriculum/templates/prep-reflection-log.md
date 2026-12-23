@@ -1,6 +1,6 @@
-# AP-NEXUS 过程与元认知反思档案（PREP Log）
+# Polymathy 过程与元认知反思档案（PREP Log）
 
-> **AP-NEXUS 过程与元认知反思档案（Process & Reflection Portfolio, PREP）**  
+> **Polymathy 过程与元认知反思档案（Process & Reflection Portfolio, PREP）**  
 > **核心作用**：记录你的真实思考轨迹、艰难取舍、团队良性摩擦与 **AI 使用透明披露**；既是防止“空降成品”的 GPA 考评依据，也是期末**元认知收官单元**的核心复盘素材。
 
 ---

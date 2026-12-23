@@ -1,7 +1,7 @@
-# AP-NEXUS
+# Polymathy
 
-**Polymath-Oriented Courses for CDFLS International Department (AP Program)**  
-成外国际部 AP 体系通才（Polymath）导向项目制素质课程研发仓库
+**Polymath-Oriented Course for CDFLS International Department (AP Program)**  
+成外国际部 AP 体系 **Polymathy**（通才导向）项目制素质课程研发仓库（`Lord-de-CDFLS/AP-NEXUS`）
 
 > 面向 **AI 时代** 与 **元认知（Metacognition）** 能力重塑，由成外国际部学生主导发起、校方指导落地的硬核项目制素质课程体系。
 
@@ -22,7 +22,7 @@
 
 ## 体系架构
 
-> 在整体架构上，**AP-NEXUS 与 AP 鼎石（AP Capstone）很像**，均以阶段化的探究项目、过程反思档案与严谨学术表达驱动高阶能力训练；在此基础上，AP-NEXUS 立足 AI 时代与通才培养，构建了独立的技能底座与元认知闭环。
+> 在整体架构上，**Polymathy 与 AP 鼎石（AP Capstone）很像**，均以阶段化的探究项目、过程反思档案与严谨学术表达驱动高阶能力训练；在此基础上，Polymathy 立足 AI 时代与通才培养，构建了独立的技能底座与元认知闭环。
 
 ```mermaid
 flowchart TB
@@ -60,7 +60,7 @@ flowchart TB
 | 目录 / 文件 | 用途说明 |
 | :--- | :--- |
 | [roadmap/ROADMAP.md](roadmap/ROADMAP.md) | **研发路线图（独立优化）**：零准备头脑风暴 → AP 课程“神经末梢→主干”黑箱逆向工程 + AI 视野拓展 → 定稿 |
-| [curriculum/OVERVIEW.md](curriculum/OVERVIEW.md) | **课程总纲**：AP-NEXUS 项目缘起、核心结构蓝图与教学原则 |
+| [curriculum/OVERVIEW.md](curriculum/OVERVIEW.md) | **课程总纲**：Polymathy 项目缘起、核心结构蓝图与教学原则 |
 | [curriculum/essential-skills/SKILLS_MATRIX_v1.md](curriculum/essential-skills/SKILLS_MATRIX_v1.md) | **第一版内容规划列表（v1）**：10 Essential Skills 进度总表（5/10）与 1:1 等权评分矩阵 |
 | [curriculum/pedagogy/](curriculum/pedagogy/onboarding-and-grouping.md) | **教学与评估机制**：前两周人物画像、刻意“良性摩擦”分组、阶段化项目与 GPA Rubric 框架 |
 | [curriculum/templates/](curriculum/templates/inquiry-proposal-form.md) | **项目过程模板库**：开题提案（IPF）、过程与元认知反思档案（PREP）、小组取舍互评表 |

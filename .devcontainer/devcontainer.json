@@ -1,5 +1,5 @@
 {
-  "name": "AP-NEXUS Curriculum Workspace",
+  "name": "Polymathy Curriculum Workspace",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/python:1": {

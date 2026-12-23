@@ -38,7 +38,7 @@ body:
   - type: textarea
     id: nexus_mapping
     attributes:
-      label: "对 AP-NEXUS《10 Essential Skills》的映射或增补建议"
+      label: "对 Polymathy《10 Essential Skills》的映射或增补建议"
       description: "是否对应现有 Skill 01–05，或暴露出必须新增的盲区技能？"
     validations:
       required: true

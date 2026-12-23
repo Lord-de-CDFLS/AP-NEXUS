@@ -6,7 +6,7 @@
 
 ## 核心哲学：从“神经末梢”逆向反推“主干”
 
-传统课程调研容易陷入“横向罗列知识点”的陷阱，最后把素质课变成学科补习班。AP-NEXUS 采用**黑箱法（Reverse Engineering）**：
+传统课程调研容易陷入“横向罗列知识点”的陷阱，最后把素质课变成学科补习班。**Polymathy** 采用**黑箱法（Reverse Engineering）**：
 
 ```mermaid
 flowchart RL
@@ -21,7 +21,7 @@ flowchart RL
         B["追问：真正决定高分与深度理解的<br/>跨学科底层思维动作是什么？"]
     end
 
-    subgraph Trunk["底层能力主干（反哺 AP-NEXUS）"]
+    subgraph Trunk["底层能力主干（反哺 Polymathy）"]
         T["10 Essential Skills<br/>+<br/>元认知（Metacognition）树干"]
     end
 
@@ -37,7 +37,7 @@ flowchart RL
 1. **收集黑箱输入/输出样本**：查阅 College Board 官方 CED（Course and Exam Description）、Scoring Guidelines、历年真题 FRQ/DBQ/PT 评分细则及高分范本。
 2. **剥离学科表层记忆**：划掉“需要死记硬背的专有名词、公式与年代”，只保留**认知操作动词**（如：*Synthesize、Evaluate Credibility、Design Control Variable、Justify Trade-off、Contextualize*）。
 3. **抽取底层主干技能**：将高频跨学科动作抽象为可迁移的通用技能（Trunk Skills）。
-4. **回映 AP-NEXUS 技能库**：
+4. **回映 Polymathy 技能库**：
    * 若已被现有 Skill 01–05 覆盖 → 标注联动点，补充真实 AP 案例；
    * 若尚未覆盖且跨科高频出现 → 作为强候选技能补齐 **Skills 06–10**。
 

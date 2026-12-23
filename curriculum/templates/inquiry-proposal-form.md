@@ -1,4 +1,4 @@
-# AP-NEXUS 开题提案表（Inquiry Proposal Form, IPF）
+# Polymathy 开题提案表（Inquiry Proposal Form, IPF）
 
 > 所有小组/个人在进入 Stage 2 深度项目执行前，须提交本开题提案表（IPF）并通过课程团队审批（Approval）后方可立项。
 
