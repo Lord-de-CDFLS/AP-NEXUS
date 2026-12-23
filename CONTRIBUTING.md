@@ -44,5 +44,10 @@
 ## 4. 文件与命名规范
 
 * 全部文档使用 UTF-8 编码的 Markdown（`.md`），代码块标明语言。
-* 会议纪要统一存放在 `docs/meetings/`，以 `YYYY-MM-DD-<topic>.md` 命名，正文中必须记录完整日期、参会人、决策结论与待办事项。
+* **会议纪要**：统一存放在 `docs/meetings/`，以 `YYYY-MM-DD-<topic>.md` 命名，正文中必须记录完整日期、参会人、决策结论与待办事项。
+* **历史 5 单元批次方案（`curriculum/essential-skills/history/`）**：
+  * 批次目录：`batch-<NN>-<YYYY-MM-DD>/`（如 `batch-01-2026-12-23/`），两位补零批次号 + 归档日期；
+  * 批次索引：目录下统一使用 `README.md`（可复制 `BATCH_TEMPLATE.md`）；
+  * 单单元卡片：`<UU>-<kebab-case-slug>.md`（如 `01-ai-literacy-and-society.md`），使用**全局累计两位编号**（`01–05`、`06–10`、`11–15`……），确保全库 ID 唯一、文件名全小写英文 `kebab-case`。
+* **总控与模板文件**：使用 `UPPER_SNAKE_CASE.md`（如 `SKILLS_MATRIX_v1.md`、`BATCH_TEMPLATE.md`）。
 * 原始录音文件（`.m4a`/`.mp3`/`.wav` 等）请勿提交至 Git 仓库（已在 `.gitignore` 屏蔽），仅提交结构化整理后的文本资产。

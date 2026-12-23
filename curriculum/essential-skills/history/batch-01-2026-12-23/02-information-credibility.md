@@ -29,5 +29,5 @@
 
 ## 3. 与项目制及元认知的衔接
 
-* **项目落地任务（草案）**：配合 Stage 1 选题调研，各小组在提交开题提案（[IPF](../templates/inquiry-proposal-form.md)）时，必须附带一份**带可信度分级的 Annotated Bibliography（注释文献清单）**，说明每条核心信源为何可信、存在什么潜在偏见（Bias）。
+* **项目落地任务（草案）**：配合 Stage 1 选题调研，各小组在提交开题提案（[IPF](../../../templates/inquiry-proposal-form.md)）时，必须附带一份**带可信度分级的 Annotated Bibliography（注释文献清单）**，说明每条核心信源为何可信、存在什么潜在偏见（Bias）。
 * **元认知映射**：训练学生审视自己**“信息输入源头的质量”**——Garbage In, Garbage Out，打破信息茧房与确认偏误（Confirmation Bias）。
