@@ -8,7 +8,7 @@
 > **校方项目负责老师（两位）**：
 > * **黄老师**：项目总负责人（成外国际部 AP / A-Level 负责人），负责最终把关与决定课程能否正式立项落地。
 > * **熊老师**：项目共同负责老师与最初倡议人，因高度欣赏赵文章与王越两位同学，率先提出了“由学生开创课程”的构想并推动项目启动。
-> **仓库与课程命名补充**：建立私有仓库 `Lord-de-CDFLS/AP-NEXUS`（*polymath oriented courses*），本课程正式定名为 **Polymathy**。
+> **仓库与课程命名补充**：初始创建私有仓库 `Lord-de-CDFLS/AP-NEXUS`（*polymath oriented courses*），同日晚正式将课程定名为 **Polymathy**，并将仓库重命名为 `Lord-de-CDFLS/Polymathy_APLiteracyCourse`。
 
 ---
 

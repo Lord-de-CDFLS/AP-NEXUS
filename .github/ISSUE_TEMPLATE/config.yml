@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Polymathy 课程总纲（Curriculum Overview）
-    url: https://github.com/Lord-de-CDFLS/AP-NEXUS/blob/main/curriculum/OVERVIEW.md
+    url: https://github.com/Lord-de-CDFLS/Polymathy_APLiteracyCourse/blob/main/curriculum/OVERVIEW.md
     about: 查阅课程缘起、体系架构与核心设计原则
   - name: 课程研发路线图（Roadmap）
-    url: https://github.com/Lord-de-CDFLS/AP-NEXUS/blob/main/roadmap/ROADMAP.md
+    url: https://github.com/Lord-de-CDFLS/Polymathy_APLiteracyCourse/blob/main/roadmap/ROADMAP.md
     about: 查看当前研发阶段与双路径深化计划
