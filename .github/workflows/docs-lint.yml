@@ -1,0 +1,61 @@
+name: Docs & Structure Check
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  verify-repo-structure:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify core files and relative Markdown links
+        run: |
+          python3 - <<'EOF'
+          import os, re, sys
+          from pathlib import Path
+
+          root = Path(".")
+          required_files = [
+              "README.md",
+              "CONTRIBUTING.md",
+              "CODE_OF_CONDUCT.md",
+              "roadmap/ROADMAP.md",
+              "curriculum/OVERVIEW.md",
+              "curriculum/essential-skills/SKILLS_MATRIX_v1.md",
+          ]
+
+          errors = []
+          for rel in required_files:
+              if not (root / rel).is_file():
+                  errors.append(f"Missing required file: {rel}")
+
+          link_re = re.compile(r'\[[^\]]+\]\(([^)]+)\)')
+          for md_path in root.rglob("*.md"):
+              if ".git" in md_path.parts:
+                  continue
+              text = md_path.read_text(encoding="utf-8")
+              # Strip fenced code blocks before checking links
+              cleaned = re.sub(r'```[\s\S]*?```', '', text)
+              for match in link_re.finditer(cleaned):
+                  target = match.group(1).strip()
+                  if target.startswith(("http://", "https://", "mailto:", "#")):
+                      continue
+                  target_path = target.split("#", 1)[0]
+                  if not target_path:
+                      continue
+                  resolved = (md_path.parent / target_path).resolve()
+                  if not resolved.exists():
+                      errors.append(f"Broken relative link in {md_path}: {target}")
+
+          if errors:
+              print("Documentation checks failed:")
+              for e in errors:
+                  print(f"  - {e}")
+              sys.exit(1)
+
+          print("All required files present and all relative Markdown links valid.")
+          EOF

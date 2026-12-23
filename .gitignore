@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors & IDEs
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Raw audio recordings & large temporary media (keep transcripts/notes, not raw audio)
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.ogg
+*.flac
+*.mp4
+*.mov
+
+# Office & LaTeX temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Python / Node (for future course tooling or student project demos)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.env
+.env.local
