@@ -1,6 +1,6 @@
 name: "AP Reverse Engineering（AP 课程黑箱逆向调研）"
 description: "Roadmap 阶段 2（路径 A）：将单门 AP 课程视作神经末梢，用黑箱法逆向反推底层能力主干"
-title: "[AP Research] AP 科目逆向剖析："
+title: "[AP Reverse] AP 科目逆向剖析："
 labels: ["ap-research", "roadmap-stage-2"]
 body:
   - type: input
@@ -15,7 +15,7 @@ body:
     attributes:
       label: "所属学科大类"
       options:
-        - AP Capstone（鼎石核心）
+        - 跨学科探究类（AP Seminar / AP Research）
         - Humanities & Social Sciences（人文社科与历史）
         - STEM & Computer Science（数理化生与计算机）
         - Arts & Design（艺术与设计）
