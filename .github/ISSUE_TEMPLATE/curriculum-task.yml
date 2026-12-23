@@ -12,7 +12,7 @@ body:
         - 课程内容与大纲
         - 教学法与 GPA Rubric
         - 宣介与自筛选文案
-        - 校方沟通（黄老师/教务）
+        - 校方沟通（黄老师/熊老师/教务）
         - 仓库基础设施
     validations:
       required: true

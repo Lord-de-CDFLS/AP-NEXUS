@@ -4,7 +4,7 @@
 ## 所属轨道（Track）
 - [ ] `roadmap/` — 课程研发路线图优化
 - [ ] `curriculum/essential-skills/` — 10 Essential Skills 技能定义或更新
-- [ ] `curriculum/pedagogy/` 或 `templates/` — 教学法、AP Capstone 模板或评分细则（Rubric）
+- [ ] `curriculum/pedagogy/` 或 `templates/` — 教学法、项目过程模板或 GPA 评分细则（Rubric）
 - [ ] `research/ap-reverse-engineering/` — AP 科目黑箱逆向工程调研
 - [ ] `syllabus/` 或 `docs/meetings/` — 课程宣介文案或会议纪要归档
 - [ ] `infra` — 仓库基础设施、模板或 CI

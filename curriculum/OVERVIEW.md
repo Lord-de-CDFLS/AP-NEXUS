@@ -1,36 +1,34 @@
 # AP-NEXUS 课程体系总纲（Curriculum Overview）
 
-> **定位**：成都外国语学校（成外）国际部 AP 体系 **Polymath（通才/博学者）** 导向的项目制素质课程  
-> **参考原型**：College Board **AP Capstone（AP 鼎石文凭项目：AP Seminar + AP Research）**
+> **定位**：成都外国语学校（成外）国际部 AP 体系 **Polymath（通才/博学者）** 导向的项目制素质课程
 
 ---
 
-## 1. 为什么是 AP-NEXUS？
+## 1. 项目缘起与使命
+
+本课程源于成外国际部一次突破性的“**由学生开创课程**”探索：
+* **倡议发起**：校方项目负责老师之一——**熊老师**，因高度欣赏赵文章与王越两位同学的学术热情与执行力，率先提出“由学生来开创一门全新课程”的构想并推动启动；
+* **总负责与决策**：成外国际部 AP / A-Level 总负责人——**黄老师**担任项目总负责人，明确提出**必须采用 Project-Based（项目制）**的硬性要求，并负责最终把关本课程能否正式立项落地；
+* **学生研发团队**：由 **赵文章**（课程发起人，教育 AI 项目 Lemma AI 创始人）与 **王越**（课程 Partner）共同主导课程体系设计与研发。
 
 传统国际部课程与校内社团课往往走向两个极端：要么陷入单一学科的应试刷题，要么沦为散漫敷衍的“水课”。与此同时，AI 时代的快速演进正在重塑学习、研究与协作的底层范式——学生容易被舆论带节奏，或误把“充钱调模型生成炫技内容”当成真正的能力成长。
 
 **AP-NEXUS** 希望在成外国际部建立一块**严谨、硬核、类比北京顶尖学术共同体氛围**的土壤：
 * 以 **10 Essential Skills** 补齐零基础高一、高二学生在 AI 时代最缺的底层技术、项目规范与认知素养；
-* 以 **AP Capstone（AP 鼎石）** 经过验证的探究式项目架构作为强监督骨架，支撑正式的 **GPA 评分与学分**；
+* 以**阶段化项目制（Staged Project）与过程反思档案**作为强监督骨架，支撑正式的 **GPA 评分与学分**；
 * 以 **元认知（Metacognition）** 作为贯穿整门课的树干与最终收官闭环，真正朝 **Polymath（通才）** 方向培养学生。
 
 ---
 
-## 2. AP-NEXUS 与 AP 鼎石（AP Capstone）核心对照
+## 2. AP-NEXUS 五大核心支柱
 
-AP Capstone 的灵魂在于 **QUEST 探究框架**（Question & Explore → Understand & Analyze → Evaluate Multiple Perspectives → Synthesize Ideas → Team, Transform, and Transmit）以及从 **AP Seminar（团队与多视角论证）** 到 **AP Research（独立深度探究与反思档案）** 的递进体系。
-
-AP-NEXUS 完整吸收了这一骨架，并注入了 **AI 时代底层素养** 与 **刻意分组协作训练**：
-
-| 维度 | AP 鼎石（AP Capstone）原型 | AP-NEXUS 体系映射与演进 |
-| :--- | :--- | :--- |
-| **方法论主轴** | **QUEST 五步探究法** | **NEXUS-QUEST + 元认知树干**：在提问、分析、多视角评估、综合与输出的全链路中，始终叠加**元认知监控**（反思“我如何思考、为何做此取舍”） |
-| **团队协作任务** | AP Seminar **PT1**（Team Project：IRR + TMP + Oral Defense） | **Stage 1–2 Seminar 式协作项目**：严禁自由组队，教师基于前两周人物画像实施**刻意分组（良性摩擦）**，通过小组互评与内容取舍（Peer Trade-off Review）共同攻关阶段任务 |
-| **信源与文献素养** | AP Seminar **Credibility Pyramid**（可信度金字塔）与 Stimulus Packet | **Skill 02（信息摄取与信息源甄别）**：直接继承可信度金字塔并拓展至 AI 时代的信息查证与优质信息源筛选 |
-| **学术表达与论文** | AP Seminar **IWA** / AP Research **Academic Paper** | **Skill 03（论文写作与结构化文档表达）**：以时间成本最可控的论文写作作为“曲线救国”载体，重点训练**论证结构化、信息取舍（Trade-off）与可复用文档撰写** |
-| **过程反思与防抄袭** | AP Research **IPF（开题提案）** + **PREP（过程与反思档案）** | **标准化开题与反思机制**：使用 [IPF 模板](templates/inquiry-proposal-form.md) 锁定方向，通过 [PREP 反思档案](templates/prep-reflection-log.md) 强制记录思维演进、取舍依据与 **AI 介入披露** |
-| **终极考核方式** | EOC 考试 + 论文 + 口头答辩（POD） | **无 AP 统考，计入 GPA**：以阶段里程碑交付物 + PREP 反思档案 + 结课结构化成果与答辩 + 元认知收官单元综合评定 GPA |
-| **AP-NEXUS 独有进化** | 传统人文/社科导向为主 | ① **AI 原理与社会影响（Skill 01）** 纠偏“外包思考”；② **黑箱法逆向工程** 统合全科 AP 底层主干；③ **广义审美与感受力（Skill 04）** 拓展通才维度 |
+| 支柱 | 核心设计与落地机制 |
+| :--- | :--- |
+| **1. 探究方法论（NEXUS-QUEST）** | 围绕“提出问题 → 分析拆解 → 多视角评估 → 综合建构 → 团队协作与输出”的完整探究闭环，并全程叠加**元认知监控**（反思“我如何思考、为何做此取舍”） |
+| **2. 刻意“良性摩擦”团队协作** | **严禁自由组队**；教师基于前两周人物画像主动分组，拆散熟人舒适圈，在可控摩擦中完成阶段性调研与 [小组互评取舍（Peer Trade-off Review）](templates/peer-tradeoff-review.md) |
+| **3. 信息素养与结构化论文表达** | 通过 **Credibility Pyramid（可信度金字塔）** 把控信息输入质量，再借“写出一篇论文”的曲线救国载体，训练**论证清晰、善做取舍、可供他人审阅且可复用**的结构化文档能力 |
+| **4. 标准化开题与过程反思档案** | 以 [开题提案表（IPF）](templates/inquiry-proposal-form.md) 锁定研究范围与边界，以 [过程与元认知反思档案（PREP Log）](templates/prep-reflection-log.md) 持续记录思维演进、取舍依据与 **AI 介入透明披露** |
+| **5. AI 底座与元认知收官闭环** | 开篇直击 AI 原理、协作边界与社会学思辨（拒绝外包思考与虚假自信），全学期通过 10 项核心技能打牢地基，期末以**元认知理论收官单元**完成思维总复盘 |
 
 ---
 
@@ -49,8 +47,8 @@ flowchart LR
     W12 --> S1 --> S2 --> S3 --> S4
 ```
 
-* **关于前两周不强约束大纲的设计**：详见 [pedagogy/onboarding-and-grouping.md](pedagogy/onboarding-and-grouping.md)
-* **关于阶段性里程碑与 GPA Rubric 框架**：详见 [pedagogy/capstone-rubric-framework.md](pedagogy/capstone-rubric-framework.md)
+* **关于前两周不强约束大纲与刻意分组的设计**：详见 [pedagogy/onboarding-and-grouping.md](pedagogy/onboarding-and-grouping.md)
+* **关于阶段性里程碑与 GPA Rubric 框架**：详见 [pedagogy/project-and-rubric-framework.md](pedagogy/project-and-rubric-framework.md)
 
 ---
 

@@ -35,8 +35,8 @@ body:
   - type: textarea
     id: metacognition_link
     attributes:
-      label: "与元认知主干及 AP Capstone 的关联"
-      description: "这项技能如何支撑顶层元认知（Metacognition），或对应 AP Seminar / AP Research 的哪个环节？"
+      label: "与元认知主干及阶段化项目的关联"
+      description: "这项技能如何支撑顶层元认知（Metacognition），并在阶段化项目（Stage 1–4）的哪个环节落地？"
     validations:
       required: true
   - type: textarea
