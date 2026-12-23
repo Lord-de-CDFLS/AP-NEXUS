@@ -61,7 +61,8 @@ flowchart TB
 | :--- | :--- |
 | [roadmap/ROADMAP.md](roadmap/ROADMAP.md) | **研发路线图（独立优化）**：零准备头脑风暴 → AP 课程“神经末梢→主干”黑箱逆向工程 + AI 视野拓展 → 定稿 |
 | [curriculum/OVERVIEW.md](curriculum/OVERVIEW.md) | **课程总纲**：Polymathy 项目缘起、核心结构蓝图与教学原则 |
-| [curriculum/essential-skills/SKILLS_MATRIX_v1.md](curriculum/essential-skills/SKILLS_MATRIX_v1.md) | **第一版内容规划列表（v1）**：10 Essential Skills 进度总表（5/10）与 1:1 等权评分矩阵 |
+| [curriculum/essential-skills/SKILLS_MATRIX_v1.md](curriculum/essential-skills/SKILLS_MATRIX_v1.md) | **候选单元总池与终极名单**：汇总全部历史批次并用于最终筛选定稿 |
+| [curriculum/essential-skills/history/](curriculum/essential-skills/history/README.md) | **5 单元历史方案归档库**：按 `batch-<NN>-<YYYY-MM-DD>/` 存放每组 5 个候选单元 |
 | [curriculum/pedagogy/](curriculum/pedagogy/onboarding-and-grouping.md) | **教学与评估机制**：前两周人物画像、刻意“良性摩擦”分组、阶段化项目与 GPA Rubric 框架 |
 | [curriculum/templates/](curriculum/templates/inquiry-proposal-form.md) | **项目过程模板库**：开题提案（IPF）、过程与元认知反思档案（PREP）、小组取舍互评表 |
 | [research/ap-reverse-engineering/](research/ap-reverse-engineering/README.md) | **阶段 2 调研基地**：AP 全科黑箱法（逆向工程）方法指南与科目追踪索引 |
@@ -74,8 +75,9 @@ flowchart TB
 
 - [x] **2026-12-23** 完成课程顶层定位、方向收敛（10 Essential Skills + 元认知收官）与分组机制确立
 - [x] **2026-12-23** 搭建仓库基础设施与标准化项目过程模板体系
-- [ ] 完成 **Roadmap 阶段 1**：补齐剩余 5 项 Essential Skills 初稿（当前进度 `5 / 10`）
-- [ ] 启动 **Roadmap 阶段 2**：AP 全科“神经末梢 → 主干”黑箱逆向工程 + AI Scope 拓展
+- [x] **2026-12-23** 完成第一组 5 单元归档（`batch-01-2026-12-23/`，单元 `01–05`）并启用 `history/` 分批筛选机制
+- [ ] 持续扩充 **历史批次**（`batch-02` 起，每 5 个单元一组）并结合 AP 黑箱逆向工程 + AI Scope 拓展
+- [ ] 从 `history/` 多批候选方案中筛选锁定**终极名单**
 - [ ] 定稿学期大纲、GPA Rubric 评分细则与课程宣介材料，提交熊老师与黄老师审核
 
 ---

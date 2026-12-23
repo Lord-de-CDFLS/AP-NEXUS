@@ -27,4 +27,4 @@
 
 ## 3. 承上启下：通往元认知的桥梁
 
-本次讨论正是从“研究历史 → 提炼跨情境规律与策略”自然升华，最终确立了**元认知（Metacognition）**作为整门课程的底层主干与收官总结单元（详见 [final-unit-metacognition.md](final-unit-metacognition.md)）。
+本次讨论正是从“研究历史 → 提炼跨情境规律与策略”自然升华，最终确立了**元认知（Metacognition）**作为整门课程的底层主干与收官总结单元（详见 [final-unit-metacognition.md](../../final-unit-metacognition.md)）。
