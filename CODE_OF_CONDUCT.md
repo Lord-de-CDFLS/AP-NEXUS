@@ -1,6 +1,6 @@
-# AP-NEXUS Academic & Collaboration Code of Conduct
+# Polymathy Academic & Collaboration Code of Conduct
 
-**AP-NEXUS** 致力于在成都外国语学校（成外）国际部建立严谨、高密度的学术共同体（Academic Community）。无论你是课程研发者、助教还是选课学生，参与本仓库与本课程均需恪守以下四项底线准则。
+**Polymathy** 致力于在成都外国语学校（成外）国际部建立严谨、高密度的学术共同体（Academic Community）。无论你是课程研发者、助教还是选课学生，参与本仓库与本课程均需恪守以下四项底线准则。
 
 ---
 

@@ -1,6 +1,6 @@
-# Contributing to AP-NEXUS
+# Contributing to Polymathy (AP-NEXUS)
 
-感谢参与 **AP-NEXUS（成外国际部 Polymath 导向素质课程）** 的课程研发与维护。为保证课程的严谨学术标准与清晰迭代脉络，请遵循以下协作规范。
+感谢参与 **Polymathy**（成外国际部 Polymath 导向素质课程）的课程研发与维护。为保证课程的严谨学术标准与清晰迭代脉络，请遵循以下协作规范。
 
 ---
 
