@@ -1,0 +1,58 @@
+name: "Skill Proposal（新技能提案）"
+description: "向《10 Essential Skills》提交一项新的候选技能，并记录双人 1:1 等权评分"
+title: "[Skill] 技能名称："
+labels: ["skill-proposal", "curriculum"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢提交新的 Essential Skill 提案。请尽量从**底层通用能力、项目可落地性与元认知升维**三个维度阐述。
+  - type: input
+    id: skill_name
+    attributes:
+      label: "技能暂定名（Skill Name）"
+      placeholder: "例如：实验设计与因果推断基础"
+    validations:
+      required: true
+  - type: dropdown
+    id: proposer
+    attributes:
+      label: "提出人（Proposer）"
+      options:
+        - 赵文章
+        - 王越
+        - 共同提出
+        - AI 启发式拓展（Roadmap 阶段 2）
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: "核心痛点与教学目标（Why & What）"
+      description: "学生当前存在什么认知/能力盲区？这项技能要解决什么问题？"
+    validations:
+      required: true
+  - type: textarea
+    id: metacognition_link
+    attributes:
+      label: "与元认知主干及 AP Capstone 的关联"
+      description: "这项技能如何支撑顶层元认知（Metacognition），或对应 AP Seminar / AP Research 的哪个环节？"
+    validations:
+      required: true
+  - type: textarea
+    id: project_integration
+    attributes:
+      label: "项目落地与 GPA 评估方式（Project & Rubric）"
+      description: "如何融入阶段化小组项目？学生会产出什么可评估的交付物？"
+    validations:
+      required: true
+  - type: input
+    id: zhao_score
+    attributes:
+      label: "赵文章评分（1–10 分，可后补）"
+      placeholder: "待评"
+  - type: input
+    id: wang_score
+    attributes:
+      label: "王越评分（1–10 分，可后补）"
+      placeholder: "待评"

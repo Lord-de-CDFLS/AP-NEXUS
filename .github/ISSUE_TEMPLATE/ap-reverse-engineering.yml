@@ -1,0 +1,44 @@
+name: "AP Reverse Engineering（AP 课程黑箱逆向调研）"
+description: "Roadmap 阶段 2（路径 A）：将单门 AP 课程视作神经末梢，用黑箱法逆向反推底层能力主干"
+title: "[AP Research] AP 科目逆向剖析："
+labels: ["ap-research", "roadmap-stage-2"]
+body:
+  - type: input
+    id: ap_subject
+    attributes:
+      label: "AP 科目名称（神经末梢）"
+      placeholder: "例如：AP Seminar / AP Research / AP World History / AP Physics C"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "所属学科大类"
+      options:
+        - AP Capstone（鼎石核心）
+        - Humanities & Social Sciences（人文社科与历史）
+        - STEM & Computer Science（数理化生与计算机）
+        - Arts & Design（艺术与设计）
+    validations:
+      required: true
+  - type: textarea
+    id: observable_outputs
+    attributes:
+      label: "黑箱输出观察（考试题型 / 大纲任务 / 高分样本特征）"
+      description: "这门 AP 课程最终要求学生输出什么？（如 FRQ、DBQ、IRR、IWA、实验报告等）"
+    validations:
+      required: true
+  - type: textarea
+    id: reverse_engineered_trunk
+    attributes:
+      label: "逆向反推的底层主干能力（Trunk Skills）"
+      description: "剥离学科表层知识点后，真正决定学生能否学透这门课的底层通用能力是什么？"
+    validations:
+      required: true
+  - type: textarea
+    id: nexus_mapping
+    attributes:
+      label: "对 AP-NEXUS《10 Essential Skills》的映射或增补建议"
+      description: "是否对应现有 Skill 01–05，或暴露出必须新增的盲区技能？"
+    validations:
+      required: true

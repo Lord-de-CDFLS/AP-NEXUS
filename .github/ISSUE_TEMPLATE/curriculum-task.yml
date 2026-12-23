@@ -1,0 +1,29 @@
+name: "Curriculum Task（课程研发与落地任务）"
+description: "追踪课程大纲撰写、评分细则（Rubric）、宣介文案、校方沟通等落地事项"
+title: "[Task] "
+labels: ["task"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: "所属模块"
+      options:
+        - Roadmap 优化
+        - 课程内容与大纲
+        - 教学法与 GPA Rubric
+        - 宣介与自筛选文案
+        - 校方沟通（黄老师/教务）
+        - 仓库基础设施
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "任务详情与完成标准（Definition of Done）"
+    validations:
+      required: true
+  - type: input
+    id: target_date
+    attributes:
+      label: "目标完成日期"
+      placeholder: "YYYY-MM-DD"
